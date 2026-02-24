@@ -10,22 +10,9 @@
 		6936A6F02F4BBE6F0040E45C /* cyberSaver.saver */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = cyberSaver.saver; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		696895222F4BFF6D00A3C171 /* Exceptions for "cyberSaver" folder in "cyberSaver" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				textures/color_000000.exr,
-			);
-			target = 6936A6EF2F4BBE6F0040E45C /* cyberSaver */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		6936A6F22F4BBE6F0040E45C /* cyberSaver */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				696895222F4BFF6D00A3C171 /* Exceptions for "cyberSaver" folder in "cyberSaver" target */,
-			);
 			path = cyberSaver;
 			sourceTree = "<group>";
 		};
